@@ -152,7 +152,7 @@ h1 {
 .sonic-win {
     position: absolute;
     top: 42px;
-    right: 50px;
+    right: 8px;
     width: 48px;
     height: 48px;
     background-image: url("assets/images/sonic_win.svg");
