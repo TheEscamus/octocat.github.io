@@ -1,5 +1,5 @@
 // Troque o caminho para escolher outra faixa dentro de assets/music.
-const MUSIC_URL = "assets/music/natal.mp3";
+const MUSIC_URL = "assets/music/natal.mpeg";
 const MUSIC_VOLUME = 0.35;
 
 const scene = document.querySelector(".scene");

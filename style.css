@@ -95,9 +95,8 @@ input {
 .friends-banner {
     display: block;
     width: min(100%, 520px);
-    height: 142px;
-    object-fit: cover;
-    object-position: center 54%;
+    height: auto;
+    object-fit: contain;
     border: 2px solid rgba(143, 201, 255, 0.8);
     border-radius: 14px;
     box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
@@ -433,10 +432,6 @@ button:focus-visible {
 
     .scene {
         height: 400px;
-    }
-
-    .friends-banner {
-        height: 118px;
     }
 
     .letter {
